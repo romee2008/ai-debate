@@ -1,5 +1,6 @@
 # 🤖 AI Debate Arena
 
+
 A CLI tool that lets Claude, Qwen and Llama debate any topic in real time.
 
 ## Demo
@@ -7,7 +8,44 @@ A CLI tool that lets Claude, Qwen and Llama debate any topic in real time.
 ![Screenshot 1](assets/screens/shot3.png)
 ![Screenshot 2](assets/screens/shot2.png)
 
+got tired of copy-pasting between ChatGPT, Claude and Gemini tabs just to get different opinions on my project.
 
+So I built AI Debate Arena — a Python CLI that makes 3 AI models debate each other in real time.
+
+Here's how it works:
+
+🟠 Claude (Anthropic) plays the Technical Architect
+— argues for security, scalability & clean code
+
+🟣 Qwen (Alibaba) plays the Product Strategist
+— argues for market fit, UX & business viability
+
+⚡ Llama 4 (Meta) plays the Devil's Advocate
+— challenges BOTH and pokes holes in every argument
+
+You type one topic.
+All 3 AIs respond, react to each other, and push back.
+You watch the debate unfold live in your terminal.
+
+The significance?
+
+Most people ask ONE AI and take the answer as gospel.
+But every AI has blind spots.
+
+When you force 3 models to debate, you get:
+✅ Multiple perspectives
+✅ Challenged assumptions
+✅ Better decisions
+
+Total cost to run: almost $0
+— Groq API is free
+— Claude API costs cents per session
+
+Built with:
+→ Python
+→ Anthropic API
+→ Groq API (free)
+→ Rich library for terminal UI
 
 
 ## How it works
