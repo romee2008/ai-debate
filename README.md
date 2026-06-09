@@ -4,6 +4,7 @@ A CLI tool that lets Claude, Qwen and Llama debate any topic in real time.
 
 ## Demo
 ![Screenshot 1](assets/screens/shot1.png)
+![Screenshot 1](assets/screens/shot3.png)
 ![Screenshot 2](assets/screens/shot2.png)
 
 
